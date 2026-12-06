@@ -1,0 +1,7 @@
+test_folder/
+rename_test/
+organizer_log.json
+organizer_summary.csv
+rename_log.json
+rename_log.csv
+__pycache__/

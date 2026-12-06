@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Rofina",
+        "course": "Python",
+        "marks": "88"
+    },
+    {
+        "name": "Arun",
+        "course": "SQL",
+        "marks": "92"
+    },
+    {
+        "name": "Priya",
+        "course": "Power BI",
+        "marks": "79"
+    }
+]
